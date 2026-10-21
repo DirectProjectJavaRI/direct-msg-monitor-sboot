@@ -3,7 +3,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>org.nhind</groupId>
 	<artifactId>direct-msg-monitor-sboot</artifactId>
-	<version>9.0.1-SNAPSHOT</version>
+	<version>9.1.0-SNAPSHOT</version>
 	<packaging>jar</packaging>
 	<name>NHIN Direct Java RI message monitor spring boot application</name>
     <description>NHIN Direct Java RI message monitor spring boot application</description>	
@@ -122,7 +122,7 @@
 		<dependency>
 			<groupId>org.nhind</groupId>
 			<artifactId>direct-msg-monitor</artifactId>
-			<version>9.0.1-SNAPSHOT</version>
+			<version>9.1.0-SNAPSHOT</version>
 		</dependency>	
 		 <!--  Database Drivers For Connectivity Options --> 		             	    
 		<dependency>
